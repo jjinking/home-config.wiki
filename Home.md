@@ -1,5 +1,5 @@
-Zsh without ohmyzsh
-[antigen](https://github.com/zsh-users/antigen#installation)
-MacOS terminal theme (tomorrow night) from https://github.com/lysyi3m
+* Zsh without ohmyzsh
+* [antigen](https://github.com/zsh-users/antigen#installation)
+* MacOS terminal theme (tomorrow night) from https://github.com/lysyi3m
 
 Emacs without spacemacs
