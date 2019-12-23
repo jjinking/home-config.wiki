@@ -11,5 +11,7 @@
 * Need to configure:
   * terminal
   * projectile
+    * find file
+    * search within project
   * layouts
   * git
