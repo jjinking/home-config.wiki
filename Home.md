@@ -8,4 +8,7 @@
 ## Emacs without spacemacs
 
 * daemon server and emacsclient
-
+* Need to configure:
+  * terminal
+  * layouts
+  * git
