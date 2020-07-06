@@ -8,10 +8,3 @@
 ## Emacs without spacemacs
 
 * daemon server and emacsclient
-* Need to configure:
-  * terminal
-  * projectile
-    * find file
-    * search within project
-  * layouts
-  * git
