@@ -8,3 +8,12 @@
 ## Emacs without spacemacs
 
 * daemon server and emacsclient
+
+## Set up new computer
+
+```zsh
+ln -s ~/home-config/dot_emacs ~/.emacs
+ln -s ~/home-config/dot_gitconfig ~/.gitconfig
+ln -s ~/home-config/dot_gitignore_global ~/.gitignore_global
+ln -s ~/home-config/dot_zshrc ~/.zshrc
+```
